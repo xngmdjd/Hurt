@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - BoundsConfiner
+  - ItemParentTransform
+  - GroundDecoration1
+  - GroundDecoration2
+  - CropsParentTransform
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground1
+    uniqueID: 3464882057
+    locked: 0
+  - name: Ground2
+    uniqueID: 664525927
+    locked: 0
+  - name: Ground3
+    uniqueID: 3745964457
+    locked: 0
+  - name: GroundDecoration1
+    uniqueID: 2472727721
+    locked: 0
+  - name: GroundDecoration2
+    uniqueID: 1332544955
+    locked: 0
+  - name: Instances
+    uniqueID: 825348341
+    locked: 0
+  - name: Front1
+    uniqueID: 3112040193
+    locked: 0
+  - name: Front2
+    uniqueID: 1499053729
+    locked: 0
+  - name: Collisions
+    uniqueID: 2067088171
+    locked: 0
+  m_RenderingLayers:
+  - Default
